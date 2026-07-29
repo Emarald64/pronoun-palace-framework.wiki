@@ -6,7 +6,7 @@
 	Strawman
 
 :name:
-	{"Housebroken" if trans}{"Straw Man" not trans}
+	{"Housebroken" if trans}{"Strawman" not trans}
 
 :description:
 	A wouge stwawman made by the pawty
