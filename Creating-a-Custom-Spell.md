@@ -25,7 +25,7 @@ or
 
 optional:
 :flags:
-	removes_word discharge_on_load (id of the character its a character spell for)
+	removes_word discharge_on_load (id of a character if its a character spell)
 ```
 
 3. Create the spell script in `res://source/spells/spell_id.gd` it should inherit Spell if you don't select a tile to affect or TileModifierSpell if it does. Look at the spells already in the game or the foggy glasses for examples of spell scripts
@@ -37,3 +37,13 @@ func _ready():
 ```
 
 5. optional: Put the spell's sprite in `res://arte/spells/spell_id.png` 
+
+## Character Spells
+
+Character spells aren't a part of the spell pool, but the SpellLoader still needs to know about them.
+```
+add_spell_data("spell_id")
+```
+This creates the proper data for the spell, without adding it to the spell pool.
+
+Also, make sure you put one of the ids of the vanilla characters in the spells flags so the spell can't be replaced. It doesn't matter which character you put.
