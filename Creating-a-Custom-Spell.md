@@ -29,7 +29,7 @@ optional:
 ```
 
 3. Create the spell script in `res://source/spells/spell_id.gd` it should inherit Spell if you don't select a tile to affect or TileModifierSpell if it does. Look at the spells already in the game or the foggy glasses for examples of spell scripts
-4. Create a mod to load your spell into the spell framework. 
+4. Create a mod script to load your spell into the spell framework. 
 
 ```
 func _ready():
