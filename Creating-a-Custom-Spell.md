@@ -18,7 +18,7 @@ The strings file for you spell should follow this template
 	o
 or
 :charge_catagory:
-	one of: common, uncommon, rare, unlimited (no charge requirement), limited (one time use?), auto (recharges after every word)
+	one of: common, uncommon, rare, unlimited (no charge requirement), limited (doesn't recharge), auto (recharges after submitting)
 
 :max_charge:
 	2
