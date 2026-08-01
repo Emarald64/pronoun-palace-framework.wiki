@@ -29,5 +29,11 @@ optional:
 ```
 
 3. Create the spell script in `res://source/spells/spell_id.gd` it should inherit Spell if you don't select a tile to affect or TileModifierSpell if it does. Look at the spells already in the game or the foggy glasses for examples of spell scripts
-4. Create a mod to load your spell into the spell framework. You can copy the foggy_glasses mod replacing the "foggy_glasses" spell id in the mod.gd with your own
+4. Create a mod to load your spell into the spell framework. 
+
+```
+func _ready():
+	SpellLoader.add_spell("spell_id",1.0,Globals.SPELL_CATEGORY.OFFENSIVE)
+```
+
 5. optional: Put the spell's sprite in `res://arte/spells/spell_id.png` 
