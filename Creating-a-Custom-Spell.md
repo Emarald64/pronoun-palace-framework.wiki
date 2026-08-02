@@ -17,7 +17,7 @@ The strings file for you spell should follow this template
 :charge_characters:
 	o
 or
-:charge_catagory:
+:charge_category:
 	one of: common, uncommon, rare, unlimited (no charge requirement), limited (doesn't recharge), auto (recharges after submitting)
 
 :max_charge:
